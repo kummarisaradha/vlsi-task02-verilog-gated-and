@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"y=1 for reset=0, enable=1, input_a=1, input_b=1",y=1,PASS,sim/model_log.txt: PASS T08
+T02,Missing or empty input,"y=x for reset=0, enable=1, input_a=1, input_b=z (unknown propagates, no silent default)",y=x,PASS,sim/model_log.txt: PASS MISSING
+T03,Constraint violation,"y=0 for reset=1, enable=1, input_a=1, input_b=1 (reset has priority)",y=0,PASS,sim/model_log.txt: PASS CONSTRAINT

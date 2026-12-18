@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (reset=0 enable=1 a=1 b=1),y=1,y=1,PASS,sim/model_log.txt line "PASS T08" (all 16 practice rows PASS)
+T02,Missing or empty input (reset=0 enable=1 a=1 b=z),y=x (unknown propagates; no silent default),y=x,PASS,sim/model_log.txt line "PASS MISSING"
+T03,Constraint violation (reset=1 enable=1 a=1 b=1),y=0 (reset has priority),y=0,PASS,sim/model_log.txt line "PASS CONSTRAINT" (same as practice row T16)
